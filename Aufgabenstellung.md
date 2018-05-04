@@ -11,7 +11,7 @@ können. Anforderungen:
     - `ort`
 
 ### Aufgaben 1.1.b)
-Fügen Sie folgende Methoden zur Klasse `Adresse` hinzu:
+- Fügen Sie folgende Methoden zur Klasse `Adresse` hinzu:
     - `static boolean istGleicherOrt(Adresse adresse1, Adresse adresse2)`
         —> _liefert true zurück, wenn Ort und PLZ gleich sind_
     - `String getBriefkopf()`
@@ -43,7 +43,7 @@ Stellen Sie entsprechende Zugriffsmethoden bereit.
 Erstellen Sie einen Konstruktor in dem die Eigenschaften `vorname`, `nachname`, `alter`, `groesse` und `adresse` gesetzt werden. 
 
 ### Aufgaben 1.2.c)
-Erstellen Sie zusätzlich einen weiteren Konstruktor in dem statt dem `alter` das Geburtsjahr übergeben wird. Errechnen Sie anschließend das Alter anhand des Geburtsdatum.
+Erstellen Sie zusätzlich einen weiteren Konstruktor in dem statt dem `alter` das Geburtsjahr übergeben wird. Errechnen Sie anschließend das Alter anhand des Geburtsdatum. Nehmen Sie als aktuelles Jahr das Jahr 2018.
 
 ### Aufgaben 1.2.d)
 
