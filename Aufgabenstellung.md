@@ -51,7 +51,6 @@ Erstellen Sie zusätzlich einen weiteren Konstruktor in dem statt dem `alter` da
     - `boolean istAelterAls (Person p)` —> _liefert true, wenn Alter größer ist als Alter von p_ 
     - `String getVollenNamen()` —> _liefert den Vor- und Nachnamen in einem String zurück_
     - `double groessenunterschiedZu (Person p)` —> _liefert den absoluten Größenunterschied zwischen der Person und p_
-    - `boolean wohnenImGleichenOrt (Person p)` —> _liefert true zurück, wenn die Adresse im gleichen Ort ist_
 
 ### Aufgaben 1.2.e)
 Erzeugen Sie mindestens zwei Objekte dieser Klasse
