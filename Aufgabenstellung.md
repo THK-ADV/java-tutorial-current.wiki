@@ -55,7 +55,7 @@ Erstellen Sie zusätzlich einen weiteren Konstruktor in dem statt dem `alter` da
 ### Aufgaben 1.2.e)
 Erzeugen Sie mindestens zwei Objekte dieser Klasse
 
-z.B. `Person Paul = new Person („Paul“, „Peters“, 26, 1,80, a2);`
+z.B. `Person paul = new Person („Paul“, „Peters“, 26, 1,80, a2);`
 
 ### Aufgaben 1.2.f)
 Wenden Sie alle Methoden der Klasse `Person` einmal an. 
